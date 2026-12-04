@@ -14,5 +14,5 @@ Agile teams, clean code, solid documentation, and continuous improvement. I've s
 **Currently:** Open to full-remote, full-time roles (Node.js / NestJS / React / TypeScript)  
 Based in Grenoble, France 🇫🇷
 
-📫 nivethavelmurugan17@gmail.com
+📫 nivethasekaor07@gmail.com
 🔗 [LinkedIn](https://linkedin.com/in/nivetha-sekar)
